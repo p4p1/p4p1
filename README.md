@@ -8,11 +8,11 @@ Red teaming and custom tooling is what I'm about. From the country of the bagett
 <img width="30%" align="right" src="assets/alkpote-philippe-katerine.gif" />
 
 <!-- BLOG-POST-LIST:START -->
-- [Not so secure boot](https://leosmith.wtf/blog/not-so-secure-boot.html)
-- [NTDLL-reconstruction](https://leosmith.wtf/blog/ntdll_reconstruction.html)
-- [Building actually dangerous malware](https://leosmith.wtf/blog/building-dangerous-malware.html)
-- [p3ng0s devlog #4: Attacking windows](https://leosmith.wtf/blog/p3ng0s-devlog-attackingwindows.html)
-- [p3ng0s devlog #3: Dropbox](https://leosmith.wtf/blog/p3ng0s-devlog-dropbox.html)
+- [Weaponizing chrome native messaging](weaponizing-chrome-native-messaging.html)
+- [Not so secure boot](not-so-secure-boot.html)
+- [NTDLL-Reconstruction](ntdll_reconstruction.html)
+- [Building actually dangerous malware](building-dangerous-malware.html)
+- [p3ng0s devlog #4: Attacking windows](p3ng0s-devlog-attackingwindows.html)
 <!-- BLOG-POST-LIST:END -->
 
 ## :chicken: Meet the zoo

@@ -19,8 +19,8 @@ Red teaming and custom tooling is what I'm about. From the country of the bagett
 
 | p4p1 | p3ng0s | b0mb | sk4r4b |
 |-----| -------- | -----| ------ |
-| [<img src="assets/p4p1.png" />](https://leosmith.wtf) | [<img src="assets/p3ng0s.png" />](https://leosmith.wtf/rice/) | [<img src="assets/b0mb.png" />](https://github.com/dr0pz0n3) | [<img src="assets/sk4r4b.png" />](https://github.com/sk4r4b) |
-| [The blog](https://leosmith.wtf/) | [The OS](https://leosmith.wtf/rice/) | [The server](https://github.com/dr0pz0n3) | [The progamming language](https://github.com/sk4r4b) |
+| [<img src="assets/p4p1.png" />](https://leosmith.wtf/blog/) | [<img src="assets/p3ng0s.png" />](https://leosmith.wtf/rice/) | [<img src="assets/b0mb.png" />](https://leosmith.wtf/api/) | [<img src="assets/sk4r4b.png" />](https://github.com/sk4r4b) |
+| [The blog](https://leosmith.wtf/blog/) | [The OS](https://leosmith.wtf/rice/) | [The server](https://leosmith.wtf/api/) | [The progamming language](https://github.com/sk4r4b) |
 
 >[!IMPORTANT]
 > You can support me by getting stickers of the projects [here](https://www.redbubble.com/people/p4piiii/shop)
